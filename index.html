@@ -3339,7 +3339,7 @@ body.internal-page-active #appGlobalFooter{display:flex}
             body: JSON.stringify({
               recipients: RECOVERY_WHATSAPP_RECIPIENTS,
               otp: generatedOtp,
-              message: `JTM BANGLADESH ATTENDANCE Admin Password Reset OTP: ${generatedOtp}`
+              message: `Jamiatul Madina Bangladesh Branch Admin Password Reset OTP: ${generatedOtp}`
             })
           });
         } catch (err) {}
@@ -4162,7 +4162,7 @@ body.internal-page-active #appGlobalFooter{display:flex}
         <html lang="bn">
         <head>
           <meta charset="UTF-8" />
-          <title>JTM BANGLADESH ATTENDANCE — পার্সেন্টেজ শিট (${periodTitle})</title>
+          <title>Jamiatul Madina Bangladesh Branch — পার্সেন্টেজ শিট (${periodTitle})</title>
           <style>
             body { font-family: 'Noto Sans Bengali', 'Inter', sans-serif; padding: 20px; color: #0f172a; }
             .header { text-align: center; border-bottom: 2px solid #0f4c3a; padding-bottom: 10px; margin-bottom: 16px; }
@@ -4177,7 +4177,7 @@ body.internal-page-active #appGlobalFooter{display:flex}
         </head>
         <body>
           <div class="header">
-            <h1>JTM BANGLADESH ATTENDANCE</h1>
+            <h1>Jamiatul Madina Bangladesh Branch</h1>
             <p>উপস্থিতির পার্সেন্টেজ শিট — সময়কাল: <strong>${periodTitle}</strong> | শাখা: <strong>${branchLabel}</strong>${rangeInfo} | মোট ছাত্র: <strong>${rows.length}</strong> জন</p>
             <button class="no-print" onclick="window.print()" style="margin-top:8px; padding:8px 16px; background:#0f4c3a; color:#fff; border:none; border-radius:6px; cursor:pointer; font-weight:600;">PDF হিসেবে সেভ / প্রিন্ট করুন</button>
           </div>
@@ -4253,7 +4253,7 @@ body.internal-page-active #appGlobalFooter{display:flex}
 
       const formattedMessage = [
         "*অ্যাডমিন এর প্রতি আবেদন*",
-        "*JTM BANGLADESH ATTENDANCE*",
+        "*Jamiatul Madina Bangladesh Branch*",
         "--------------------------------",
         "*ব্রাঞ্চের নাম:* " + branchName,
         "*সাবজেক্ট:* " + subject,
@@ -4423,7 +4423,7 @@ body.internal-page-active #appGlobalFooter{display:flex}
         <html lang="bn">
         <head>
           <meta charset="UTF-8" />
-          <title>JTM BANGLADESH ATTENDANCE — হাজিরা রিপোর্ট (${periodTitle})</title>
+          <title>Jamiatul Madina Bangladesh Branch — হাজিরা রিপোর্ট (${periodTitle})</title>
           <style>
             body { font-family: 'Noto Sans Bengali', 'Inter', sans-serif; padding: 20px; color: #0f172a; }
             .header { text-align: center; border-bottom: 2px solid #0f4c3a; padding-bottom: 10px; margin-bottom: 16px; }
@@ -4439,7 +4439,7 @@ body.internal-page-active #appGlobalFooter{display:flex}
         </head>
         <body>
           <div class="header">
-            <h1>JTM BANGLADESH ATTENDANCE</h1>
+            <h1>Jamiatul Madina Bangladesh Branch</h1>
             <p>ছাত্র হাজিরা হিস্ট্রি ডকুমেন্ট — সময়কাল: <strong>${periodTitle}</strong> | মোট ছাত্র: <strong>${rows.length}</strong> জন</p>
             <button class="no-print" onclick="window.print()" style="margin-top:8px; padding:8px 16px; background:#0f4c3a; color:#fff; border:none; border-radius:6px; cursor:pointer; font-weight:600;">PDF হিসেবে সেভ / প্রিন্ট করুন</button>
           </div>
@@ -4744,9 +4744,9 @@ body.internal-page-active #appGlobalFooter{display:flex}
     });
 
     document.getElementById("cardAttendanceInfo")?.addEventListener("click", () => {
-      document.getElementById("cardInfoTitle").textContent = "JTM BANGLADESH ATTENDANCE";
+      document.getElementById("cardInfoTitle").textContent = "Jamiatul Madina Bangladesh Branch";
       document.getElementById("cardInfoBody").innerHTML = `
-        <p><strong>JTM BANGLADESH ATTENDANCE</strong> পোর্টালের মাধ্যমে বছর ও শাখা ভিত্তিক ছাত্র তথ্য, ভর্তির আবেদন অনুমোদন, মাসিক ক্যালেন্ডার কাস্টমাইজেশন, উপস্থিতির পার্সেন্টেজ ও দৈনিক হাজিরা সুশৃঙ্খলভাবে ব্যবস্থাপনা করা যায়।</p>
+        <p><strong>Jamiatul Madina Bangladesh Branch</strong> পোর্টালের মাধ্যমে বছর ও শাখা ভিত্তিক ছাত্র তথ্য, ভর্তির আবেদন অনুমোদন, মাসিক ক্যালেন্ডার কাস্টমাইজেশন, উপস্থিতির পার্সেন্টেজ ও দৈনিক হাজিরা সুশৃঙ্খলভাবে ব্যবস্থাপনা করা যায়।</p>
       `;
       cardInfoModal.classList.remove("hidden");
     });
@@ -7459,7 +7459,7 @@ body.internal-page-active #appGlobalFooter{display:flex}
           pendingDeletePayload = payload;
 
           const msgText = [
-            "*JTM BANGLADESH ATTENDANCE*",
+            "*Jamiatul Madina Bangladesh Branch*",
             "*ডাটা ডিলিট ভেরিফিকেশন OTP*",
             "--------------------------------",
             "*OTP কোড:* " + generatedOtp,
